@@ -1,5 +1,5 @@
 export interface INewProductRequest {
-  title: string;
+  	title: string;
 	price: number;
 	description: string;
 	category: string;
